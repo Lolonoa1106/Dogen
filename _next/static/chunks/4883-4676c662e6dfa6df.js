@@ -998,14 +998,7 @@
                             })]
                         })
                     }
-                    return (0, i.jsx)("div", {
-                        className: "rounded-[12px] h-[44px] w-[205px] border drop-shadow-[3px_4px_0_#000] justify-center	z-10 border-black border-solid py-[9px] px-[20px] flex gap-[10px] bg-white items-center flex-shrink-0 cursor-pointer relative",
-                        onClick: () => F(!0),
-                        children: (0, i.jsx)("p", {
-                            className: "whitespace-nowrap text-black text-center",
-                            children: e("connect")
-                        })
-                    })
+                    return (0, i.jsx)
                 }
         },
         37061: function (e, t, n) {
@@ -1269,31 +1262,15 @@
                                 className: "hover:text-[#FFD319] transition-all",
                                 children: "Dogenomics"
                             }), (0, i.jsx)(r.rU, {
-                                href: "/leaderboard",
-                                className: "hover:text-[#FFD319] transition-all",
-                                onClick: () => u(!1),
-                                children: "Leaderboard"
-                            }), (0, i.jsx)(r.rU, {
                                 href: "/#roadmap",
                                 className: "hover:text-[#FFD319] transition-all",
                                 onClick: () => u(!1),
                                 children: "Roadmap"
                             }), (0, i.jsx)(r.rU, {
-                                href: "https://docs.dogen.meme/dogen/presale/how-to-buy-usddogen-token-on-presale",
-                                target: "_blank",
-                                className: "hover:text-[#FFD319] transition-all",
-                                children: "How to Buy"
-                            }), (0, i.jsx)(r.rU, {
                                 href: "/#faq",
                                 onClick: () => u(!1),
                                 className: "hover:text-[#FFD319] transition-all",
                                 children: "FAQ"
-                            }), (0, i.jsx)(r.rU, {
-                                href: "https://docs.dogen.meme/",
-                                target: "_blank",
-                                onClick: () => u(!1),
-                                className: "hover:text-[#FFD319] transition-all",
-                                children: "Dogumentation"
                             }), (0, i.jsx)("hr", {
                                 className: "border-b border-white opacity-10 w-[300px]"
                             })]

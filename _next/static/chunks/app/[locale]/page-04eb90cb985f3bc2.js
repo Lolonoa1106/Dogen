@@ -60,7 +60,7 @@
       s(58474).env.NEXT_PUBLIC_SOL_VAULT,
         new a.PublicKey("ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"),
         new a.PublicKey("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA");
-      let l = "B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah";
+      let l = "TBA";
     },
     50421: function (e, t, s) {
       "use strict";
@@ -311,40 +311,8 @@
                 question: s("question6"),
                 answer: (0, a.jsx)(a.Fragment, { children: s("answer6") }),
               },
-              {
-                question: s("question7"),
-                answer: (0, a.jsx)(a.Fragment, {
-                  children: s.rich("answer7", {
-                    link: (e) =>
-                      (0, a.jsxs)(p.rU, {
-                        target: "_blank",
-                        href: "https://docs.dogen.meme",
-                        className:
-                          "underline hover:text-[#FFD319] transition-all",
-                        children: [e, "."],
-                      }),
-                  }),
-                }),
-              },
-              {
-                question: s("question8"),
-                answer: (0, a.jsx)(a.Fragment, {
-                  children: s.rich("answer8", {
-                    br: () =>
-                      (0, a.jsxs)(a.Fragment, {
-                        children: [(0, a.jsx)("br", {}), (0, a.jsx)("br", {})],
-                      }),
-                    link: (e) =>
-                      (0, a.jsxs)(p.rU, {
-                        target: "_blank",
-                        href: "https://docs.dogen.meme/how-to-buy/how-to-buy-usddogen-token-on-presale",
-                        className:
-                          "underline hover:text-[#FFD319] transition-all",
-                        children: [e, "."],
-                      }),
-                  }),
-                }),
-              },
+              
+              
             ];
           return (0, a.jsxs)("section", {
             className: "".concat(
@@ -1914,7 +1882,7 @@
           blurHeight: 0,
         },
         b = {
-          src: "/_next/static/media/solscan.fad67ee9.svg",
+          src: "/_next/static/media/etherscan-logo-light.svg",
           height: 30,
           width: 181,
           blurWidth: 0,
@@ -1984,7 +1952,7 @@
           r = [
             {
               title: "Solscan",
-              link: "https://solscan.io/token/B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah",
+              link: "https://solscan.io/token/TBA",
               color: "#C74AE3",
               img: b,
             },
@@ -2020,7 +1988,7 @@
             },
             {
               title: "Top100Token",
-              link: "https://top100token.com/address/B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah",
+              link: "https://top100token.com/address/TBA",
               color: "#F99316",
               img: g,
             },
@@ -2077,8 +2045,7 @@
                             className:
                               "flex gap-[18px] md:gap-[12px] items-center sm:flex-wrap justify-center",
                             children: [
-                              (0, a.jsx)(C.default, {
-                                href: "https://dexscreener.com/solana/3hsn6jardlykl7ssar69vxadjw4y9zgz9ysn5s6ngl1b",
+                              (0, a.jsx)("div", {
                                 target: "_blank",
                                 className:
                                   "hover:brightness-125 transition-all",
@@ -2100,9 +2067,7 @@
                             className:
                               "flex gap-[18px] md:gap-[12px] items-center sm:flex-wrap justify-center",
                             children: [
-                              (0, a.jsx)(C.default, {
-                                href: "https://github.com/SpyWolfNetwork/Smart_Contract_Audits/blob/main/September_2024/Dogen_B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah.pdf",
-                                target: "_blank",
+                              (0, a.jsx)("div", {
                                 className:
                                   "hover:brightness-125 transition-all",
                                 children: (0, a.jsx)(x.default, {
@@ -2117,9 +2082,7 @@
                                 className:
                                   "border-l-[#383838] border-l border-solid h-[80px] w-[1px] md:hidden",
                               }),
-                              (0, a.jsx)(C.default, {
-                                href: "https://www.cyberscope.io/audits/2-dogen",
-                                target: "_blank",
+                              (0, a.jsx)("div", {
                                 className:
                                   "hover:brightness-125 transition-all",
                                 children: (0, a.jsx)(x.default, {
@@ -2134,19 +2097,6 @@
                                 className:
                                   "border-l-[#383838] border-l border-solid h-[80px] w-[1px] md:hidden",
                               }),
-                              (0, a.jsx)(C.default, {
-                                href: "https://smartstate.tech/reports/dogen-token-audit-report-08102024.html",
-                                target: "_blank",
-                                className:
-                                  "hover:brightness-125 transition-all",
-                                children: (0, a.jsx)(x.default, {
-                                  alt: "smartstate",
-                                  src: "/smartState1.svg",
-                                  className: "md:w-[140px] h-auto",
-                                  width: 220,
-                                  height: 95,
-                                }),
-                              }),
                             ],
                           }),
                         ],
@@ -2159,11 +2109,11 @@
                           children: [
                             s
                               ? "B7xavr...Tnbrah"
-                              : "B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah",
+                              : "TBA",
                             (0, a.jsx)("button", {
                               onClick: (e) => {
                                 (0, j.v)(
-                                  "B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah"
+                                  "TBA"
                                 ),
                                   t(!0);
                               },
@@ -2214,8 +2164,8 @@
                         {
                           className: "token-info-slide",
                           children: (0, a.jsx)(C.default, {
-                            href: l,
-                            target: "_blank",
+                            href: "/",
+                            // target: "_blank",
                             className: "transition-all hover:brightness-[130%]",
                             children: (0, a.jsx)("div", {
                               className:
@@ -3176,7 +3126,7 @@
                       },
                       amountIn: new C.BN(Number(e) * i.LAMPORTS_PER_SOL),
                       mintIn: t,
-                      mintOut: "B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah",
+                      mintOut: "TBA",
                       slippage: a,
                     }),
                   computeIn: (e) =>
@@ -3190,7 +3140,7 @@
                       },
                       amountOut: new C.BN(Number(e)),
                       mintIn: t,
-                      mintOut: "B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah",
+                      mintOut: "TBA",
                       slippage: a,
                     }),
                 });
@@ -3414,7 +3364,7 @@
             ee(!0),
               await h({
                 inputMint: W.mint,
-                outputMint: "B7xavrAozTa1msQxu8YAcvPftf76x1fJYyLrYdTnbrah",
+                outputMint: "TBA",
                 amount: Number(o) * i.LAMPORTS_PER_SOL,
                 slippage: m,
                 owner: s,
