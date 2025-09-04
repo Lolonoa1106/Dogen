@@ -292,7 +292,7 @@
                     tg: (e) =>
                       (0, a.jsxs)("a", {
                         onClick: (e) => e.stopPropagation(),
-                        href: "https://t.me/Dogen_Portal",
+                        href: "https://t.me",
                         className: "!text-black",
                         children: [e, " "],
                       }),
@@ -2717,7 +2717,7 @@
                     className: "flex gap-[20px] mt-[10px]",
                     children: [
                       (0, a.jsx)(f.default, {
-                        href: "https://x.com/dogenmeme",
+                        href: "https://x.com",
                         target: "_blank",
                         children: (0, a.jsx)("div", {
                           className: "hover:text-[#FFD319] transition-all",
@@ -2725,7 +2725,7 @@
                         }),
                       }),
                       (0, a.jsx)(f.default, {
-                        href: "https://t.me/Dogen_Portal",
+                        href: "https://t.me",
                         target: "_blank",
                         children: (0, a.jsx)("div", {
                           className: "hover:text-[#FFD319] transition-all",

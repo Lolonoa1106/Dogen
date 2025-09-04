@@ -373,7 +373,7 @@ c: T4ed, M42 .0741 21.037 C42 .0741 32.6555 32.6555 42.0741 21.037 42.0741 C9 .4
                                         "children": "Follow us on"
                                     }],
                                     ["$", "$Lb", null, {
-                                        "href": "https://x.com/dogenmeme",
+                                        "href": "https://x.com",
                                         "target": "_blank",
                                         "children": ["$", "div", null, {
                                             "className": "flex gap-[10px] items-center h-[24px] group transition-all",
@@ -414,7 +414,7 @@ c: T4ed, M42 .0741 21.037 C42 .0741 32.6555 32.6555 42.0741 21.037 42.0741 C9 .4
                                         }]
                                     }],
                                     ["$", "$Lb", null, {
-                                        "href": "https://t.me/Dogen_Portal",
+                                        "href": "https://t.me",
                                         "target": "_blank",
                                         "children": ["$", "div", null, {
                                             "className": "flex gap-[10px] items-center h-[24px] group transition-all",
@@ -541,7 +541,7 @@ c: T4ed, M42 .0741 21.037 C42 .0741 32.6555 32.6555 42.0741 21.037 42.0741 C9 .4
                                 ]
                             }],
                             ["$", "$Lb", null, {
-                                "href": "#hero",
+                                "href": "/",
                                 "children": ["$", "button", null, {
                                     "className": "w-[104px] h-[104px] rounded-full bg-[#FFD319] px-[27px] flex-col py-[10px] gap-[10px] group hidden xl:flex",
                                     "children": [
@@ -574,7 +574,7 @@ c: T4ed, M42 .0741 21.037 C42 .0741 32.6555 32.6555 42.0741 21.037 42.0741 C9 .4
                         }]
                     }],
                     ["$", "$Lb", null, {
-                        "href": "#hero",
+                        "href": "/",
                         "children": ["$", "button", null, {
                             "className": "w-[174px] h-[174px] rounded-full bg-[#FFD319] px-[45px] flex flex-col py-[11px] gap-[16px] group xl:hidden",
                             "children": [
